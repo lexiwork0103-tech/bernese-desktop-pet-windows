@@ -1,1 +1,18 @@
-# bernese-desktop-pet-windows
+# 桌面伯恩山 Windows 版
+
+这个版本沿用 macOS v8.0 的小狗素材。面向 Windows 10 / 11 的 x64 和 ARM64 电脑。运行生成的 EXE 后，小狗出现在屏幕右下角，菜单在任务栏右侧的系统托盘。
+
+- 鼠标移近可以吸引小狗的视线并让它摇尾巴。左右抚摸头部会让它眯眼吐舌。
+- 在坐着的小狗肚子上快速左右划动，小狗会翻肚皮，轻划四爪并摇尾巴。
+- 左键单击向左走，右键单击向右走。左键双击摇屁股，右键双击水平来回跑。
+- 按住左键可移动小狗，拖到窗口上沿附近松开可以趴窗。
+- 从系统托盘可以喂狗粮、戴圣诞帽、暂停自动散步、隐藏小狗、重置位置或退出。喂食时把出现的食盆拖到小狗身上。
+- 久未互动时，小狗会随机长距离散步或打哈欠。约一分钟后，静坐或趴窗时会露出伤心表情。
+
+## 用 GitHub Actions 生成 EXE
+
+将解压出来的源码提交到一个 Windows 版仓库的根目录，包含 `.github/workflows/build-windows.yml`。在仓库的 **Actions → Build Windows app** 页面等待运行完成。打开成功的构建，在 **Artifacts** 下载适合电脑的版本。多数 Intel 或 AMD 电脑选 **x64**，搭载 ARM 处理器的电脑选 **ARM64**。
+
+## 本地构建
+
+安装 Go 1.24 后，在项目目录通过 PowerShell 运行 `./build-windows.ps1`。ARM64 用 `./build-windows.ps1 -Architecture arm64`。输出在 `dist`，PNG 素材已嵌入 EXE。
