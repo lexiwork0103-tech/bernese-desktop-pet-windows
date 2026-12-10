@@ -1,9 +1,11 @@
 # 桌面伯恩山
 
+
 ## 下载 Windows 版
 
-- [下载 Windows x64 版（Intel／AMD）](https://github.com/lexiwork0103-tech/bernese-desktop-pet-windows/releases/download/v10.4-windows/BerneseDesktopPet-v10.4-Windows-x64.zip)
+- [下载 Windows x64 版（Intel / AMD）](https://github.com/lexiwork0103-tech/bernese-desktop-pet-windows/releases/download/v10.4-windows/BerneseDesktopPet-v10.4-Windows-x64.2.zip)
 - [下载 Windows ARM64 版](https://github.com/lexiwork0103-tech/bernese-desktop-pet-windows/releases/download/v10.4-windows/BerneseDesktopPet-v10.4-Windows-ARM64.zip)
+
 下载后解压，双击 `BerneseDesktopPet.exe`。
 
 小狗默认正面坐在原地。鼠标靠近时，小狗看向光标，并以尾根为转轴让整根尾巴沿弧线上下摆动。离开小狗 15 秒后，它会随机散步、坐着打哈欠，或原地盘起来睡觉。睡着时会闭眼闭嘴、轻轻呼吸，头旁飘出几个 Z，鼠标靠近就会醒来。散步时会朝可用距离较长的一侧走到屏幕边缘。约一分钟没有互动时，小狗会露出伤心的表情，再互动就会恢复。光标靠近会立刻结束散步。
