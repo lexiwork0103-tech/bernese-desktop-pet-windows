@@ -1,3 +1,3 @@
 module bernese-desktop-pet-windows
 
-go 1.19
+go 1.24
